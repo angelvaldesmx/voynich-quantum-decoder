@@ -1,0 +1,11 @@
+# Ignorar binarios, datos pesados y releases
+releases/
+data/
+docs/*.pdf
+notebooks/*.pdf
+notebooks/data/
+quantum_env/
+__pycache__/
+*.zip
+*.pdf
+README_*.md
