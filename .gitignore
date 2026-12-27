@@ -1,11 +1,5 @@
-# Ignorar binarios, datos pesados y releases
-releases/
-data/
-docs/*.pdf
-notebooks/*.pdf
-notebooks/data/
-quantum_env/
 __pycache__/
+*.pyc
+releases/
 *.zip
-*.pdf
-README_*.md
+notebooks/VOYNICH_CODICE_COMPLETO_FACSIMILAR_YALE_V9.pdf
