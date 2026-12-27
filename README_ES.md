@@ -111,6 +111,6 @@ Las celdas de corrección (`celdas/`) se ejecutan sobre el CSV maestro y reprodu
 
 ## Citar
 
-> Valdes, A. (2026). *Una posible lectura del Voynich, y la prueba que la puso en duda* (edición corregida). Zenodo. https://doi.org/10.5281/zenodo.23934095
+> Valdes, A. (2026). *Una posible lectura del Voynich, y la prueba que la puso en duda* (edición corregida). Zenodo. https://doi.org/10.5281/zenodo.25678358
 
 Si citas la lectura propuesta, cita también la corrección. La versión 1 queda en Zenodo como registro histórico; esta edición la corrige, no la esconde.

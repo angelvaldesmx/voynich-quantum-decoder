@@ -79,7 +79,7 @@ But a real text would change vocabulary between a plant, a zodiac wheel, and a b
 ├── requirements.txt
 ├── generate_release.py               # Builds the books and packages the release
 ├── notebooks/
-│   ├── VOYNICH_CODICE_COMPLETO_FACSIMILAR_YALE_V9.pdf   # Facsimile edition, 227 pages
+│   ├── VOYNICH_CODICE_COMPLETO_FACSIMILAR_YALE_V9.pdf   # Facsimile edition, 227 pages — archived on Zenodo (DOI above), not in this repo
 │   └── VOYNICH_QUANTUM_DECODER_PRODUCTION_v3.ipynb      # Original v3 notebook
 ├── data/
 │   ├── voyEVA.txt / C-D_ivtff_0d.txt                    # EVA and Currier corpora
@@ -111,6 +111,6 @@ The correction cells (`celdas/`) run on the master CSV and reproduce the numbers
 
 ## Cite
 
-> Valdes, A. (2026). *A Possible Reading of the Voynich, and the Test That Put It in Doubt* (corrected edition). Zenodo. https://doi.org/10.5281/zenodo.23934095
+> Valdes, A. (2026). *A Possible Reading of the Voynich, and the Test That Put It in Doubt* (corrected edition). Zenodo. https://doi.org/10.5281/zenodo.25678358
 
 If you cite the proposed reading, cite the correction too. Version 1 remains on Zenodo as the historical record; this edition corrects it, it does not hide it.
