@@ -1,0 +1,215 @@
+*, *::before, *::after {
+    box-sizing: border-box;
+}
+
+@page {
+    size: A4;
+    margin: 16mm 14mm 18mm 14mm;
+    background-color: #fcfbf9;
+    @bottom-left {
+        content: "Valdes, A. (2026) • Una posible lectura del Voynich, y la prueba que la puso en duda";
+        font-family: 'Georgia', 'Times New Roman', serif;
+        font-size: 7.5pt;
+        color: #64748b;
+    }
+    @bottom-right {
+        content: "Page " counter(page) " of " counter(pages);
+        font-family: 'Georgia', 'Times New Roman', serif;
+        font-size: 7.5pt;
+        color: #64748b;
+    }
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #fcfbf9;
+    color: #1e293b;
+    font-family: 'Georgia', 'Times New Roman', serif;
+    font-size: 9.8pt;
+    line-height: 1.48;
+    text-align: justify;
+}
+
+.header-banner {
+    margin: -16mm -14mm 14px -14mm;
+    padding: 22px 14mm 18px 14mm;
+    background-color: #1b263b;
+    color: #f8fafc;
+    border-bottom: 4px solid #b45309;
+    text-align: left;
+}
+
+.doc-type {
+    font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+    font-size: 7.5pt;
+    font-weight: bold;
+    letter-spacing: 1.2px;
+    color: #f59e0b;
+    margin-bottom: 6px;
+    text-transform: uppercase;
+}
+
+.header-banner h1 {
+    font-family: 'Georgia', 'Times New Roman', serif;
+    font-size: 16.5pt;
+    line-height: 1.25;
+    margin: 0 0 10px 0;
+    color: #ffffff;
+    font-weight: bold;
+}
+
+.author-block {
+    font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+    font-size: 8.5pt;
+    line-height: 1.4;
+    color: #cbd5e1;
+}
+
+.author-block strong {
+    color: #ffffff;
+    font-size: 9.5pt;
+}
+
+.author-block span {
+    color: #fbbf24;
+}
+
+.abstract-box {
+    background-color: #f1efe9;
+    border-left: 4px solid #1b263b;
+    padding: 10px 14px;
+    margin-bottom: 14px;
+    font-size: 9.2pt;
+    line-height: 1.42;
+}
+
+.abstract-title {
+    font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+    font-size: 10pt;
+    font-weight: bold;
+    color: #1b263b;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin-bottom: 6px;
+}
+
+.abstract-box p {
+    margin: 4px 0;
+}
+
+.keywords {
+    margin-top: 8px !important;
+    padding-top: 6px;
+    border-top: 1px solid #cbd5e1;
+    font-size: 8.8pt;
+    color: #334155;
+}
+
+h2 {
+    font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+    font-size: 12.2pt;
+    font-weight: bold;
+    color: #1b263b;
+    border-left: 4px solid #b45309;
+    padding-left: 8px;
+    margin-top: 16px;
+    margin-bottom: 8px;
+    page-break-after: avoid;
+    text-align: left;
+}
+
+h3 {
+    font-family: 'Georgia', 'Times New Roman', serif;
+    font-size: 10.5pt;
+    font-weight: bold;
+    font-style: italic;
+    color: #7c2d12;
+    margin-top: 12px;
+    margin-bottom: 6px;
+    page-break-after: avoid;
+    text-align: left;
+}
+
+p {
+    margin: 0 0 8px 0;
+}
+
+ul, ol {
+    margin: 4px 0 10px 0;
+    padding-left: 20px;
+}
+
+li {
+    margin-bottom: 4px;
+}
+
+.math {
+    font-family: 'Times New Roman', Times, serif;
+    font-style: italic;
+    font-weight: bold;
+    color: #7c2d12;
+}
+
+.equation-box {
+    text-align: center;
+    margin: 10px 0;
+    padding: 8px 12px;
+    background-color: #f4f1ea;
+    border: 1px solid #d6d3cd;
+    font-size: 10.5pt;
+    page-break-inside: avoid;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 10px 0 14px 0;
+    font-size: 8.5pt;
+    line-height: 1.35;
+    text-align: left;
+}
+
+th {
+    background-color: #1b263b;
+    color: #ffffff;
+    font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+    font-weight: bold;
+    padding: 6px 8px;
+    border: 1px solid #1b263b;
+}
+
+td {
+    padding: 5px 8px;
+    border: 1px solid #cbd5e1;
+    vertical-align: top;
+}
+
+tr:nth-child(even) td {
+    background-color: #f4f1ea;
+}
+
+tr {
+    page-break-inside: avoid;
+}
+
+code {
+    font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+    font-size: 8.5pt;
+    font-weight: bold;
+    color: #0f172a;
+    background-color: #e2e8f0;
+    padding: 1px 4px;
+    border-radius: 2px;
+}
+
+hr {
+    border: none;
+    border-top: 1px solid #cbd5e1;
+    margin: 14px 0;
+}
+
+/* Ocultar bloque de título visual predeterminado de Pandoc */
+#title-block-header, .title-block-header {
+    display: none !important;
+}
